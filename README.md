@@ -2,16 +2,30 @@
 
 Eine schlanke Web-App (PWA) zum Tracken von Ernährung und Gewicht. Ohne Konto, ohne eigenes Backend.
 
+## Screenshots
+
+Mit Beispieldaten.
+
+<p>
+  <img src="screenshot-heute.png" width="260" alt="Tagesübersicht">
+  <img src="screenshot-eintrag.png" width="260" alt="Eintrag prüfen">
+</p>
+
 ## Funktionen
 
 - Lebensmittel per Foto auswerten (KI-Modell deiner Wahl)
 - Barcode aus einem Foto lesen oder Nummer eintippen (Open Food Facts)
 - Manuelle Eingabe und gespeicherte Gerichte
+- Heutige Einträge nachträglich ändern, Nährwerte zum Namen per KI neu schätzen
 - Grund- und Gesamtumsatz nach Mifflin-St Jeor
 - Zielbereiche für Kalorien, Eiweiß, Kohlenhydrate und Fett
 - Gewichtsverlauf
 - Einträge der letzten 14 Tage ansehen (schreibgeschützt, bearbeitbar ist nur der aktuelle Tag)
 - Backup exportieren und laden
+
+## Nährwerte eingeben
+
+Nährwerte werden immer **je 100 g bzw. 100 ml** eingetragen, die Menge separat. Die App rechnet um. Beispiel: 42 kcal je 100 ml und 330 ml ergeben rund 139 kcal. Beim Barcode-Scan steht die Menge zunächst auf 100 und muss angepasst werden.
 
 ## Installation
 
